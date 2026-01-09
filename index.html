@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>เป็นแฟนกันนะ 💖</title>
+<style>
+body {
+  text-align: center;
+  font-family: sans-serif;
+  margin-top: 100px;
+}
+#yes {
+  font-size: 22px;
+  padding: 12px 24px;
+}
+#no {
+  padding: 10px 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>เป็นแฟนกับเราไหม 💕</h1>
+
+<button id="yes">เป็นแฟนกัน</button>
+<button id="no">ไม่รัก</button>
+
+<script>
+let size = 22;
+document.getElementById("no").onclick = function () {
+  size += 10;
+  document.getElementById("yes").style.fontSize = size + "px";
+};
+document.getElementById("yes").onclick = function () {
+  document.body.innerHTML = "<h1>เย้! เราเป็นแฟนกันแล้ว 💖🥰</h1>";
+};
+</script>
+
+</body>
+</html>
